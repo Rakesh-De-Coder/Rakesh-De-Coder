@@ -10,6 +10,14 @@
 <a href="https://leetcode.com/u/rakeshdecoder/"><img src="https://img.shields.io/badge/LeetCode-Solutions-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="https://github.com/Rakesh-De-Coder?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_Repos-181717?style=for-the-badge&logo=github" alt="Repositories"/></a>
 
+<a href="mailto:rakeshofficial9451@gmail.com">
+  <img src="https://img.shields.io/badge/Email_Me-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me"/>
+</a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=rakeshofficial9451@gmail.com">
+  <img src="https://img.shields.io/badge/Open_Gmail-Compose_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Open Gmail"/>
+</a>
+
+
 <!-- Add your email and resume here, then remove these comment markers:
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/Resume-Download-16A34A?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
